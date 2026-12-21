@@ -1,0 +1,40 @@
+.tx-shell .tx-sidebar {
+  background: var(--midnight-navy);
+  color: var(--soft-ivory);
+}
+
+.tx-shell .tx-content {
+  background: var(--warm-cream);
+  min-height: calc(100vh - 66px);
+}
+
+.tx-shell .tx-topbar {
+  background: #fffdf8;
+  border-bottom: 1px solid #e8e0d2;
+}
+
+.tx-shell .tx-nav-link {
+  color: #c4c9d3;
+}
+
+.tx-shell .tx-nav-link.active {
+  background: #263756;
+  color: #fff;
+}
+
+.tx-shell .tx-nav-link:hover {
+  background: #202f4b;
+}
+
+.tx-shell .tx-brand {
+  color: #fff;
+}
+
+.tx-shell .tx-brand-mark {
+  background: var(--metallic-gold);
+  color: var(--midnight-navy);
+}
+
+.tx-shell .tx-side-label {
+  color: #9ca8bc;
+}

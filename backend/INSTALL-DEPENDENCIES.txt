@@ -1,0 +1,12 @@
+TAXORA backend dependency update
+
+The PDF and Excel report endpoints require the following runtime packages:
+  pdfkit
+  exceljs
+
+From the backend directory, run once:
+  npm install
+
+Use npm install (not npm ci) for this update so npm can refresh package-lock.json with the two new dependencies.
+
+The currency converter uses TAXORA's manually maintained MongoDB rates. It does not call Frankfurter or another external currency API.

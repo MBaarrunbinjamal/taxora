@@ -1,0 +1,345 @@
+
+.engagement-container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.tax-resource-section {
+  padding: 110px 7%;
+  background: var(--soft-ivory);
+  color: var(--midnight-navy);
+}
+
+.engagement-heading h2 {
+  margin: 0;
+  font-size: clamp(38px, 5vw, 66px);
+  line-height: 1.08;
+  letter-spacing: -2px;
+}
+
+.engagement-heading h2 span {
+  color: #9b8050;
+}
+
+.engagement-heading > p {
+  max-width: 480px;
+  color: var(--on-cream-muted);
+  line-height: 1.8;
+  margin-top: 20px;
+}
+
+.tax-resource-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 60px;
+}
+
+.tax-resource-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 320px;
+  padding: 26px;
+  background: var(--warm-cream);
+  border: 1px solid var(--outline-variant);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tax-resource-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(16, 27, 53, 0.09);
+}
+
+.tax-resource-top,
+.tax-resource-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tax-resource-top {
+  color: var(--on-cream-muted);
+  font-family: var(--font-mono);
+  font-size: 10px;
+}
+
+.tax-resource-top span:last-child {
+  color: var(--metallic-gold);
+  font-size: 19px;
+}
+
+.tax-resource-category {
+  margin-top: 65px;
+  color: var(--muted-teal);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 1px;
+}
+
+.tax-resource-card h3 {
+  margin: 12px 0 8px;
+  font-size: 21px;
+}
+
+.tax-resource-card > p {
+  color: var(--on-cream-muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.tax-resource-bottom {
+  margin-top: auto;
+  padding-top: 22px;
+  border-top: 1px solid var(--outline-variant);
+}
+
+.tax-resource-bottom > span {
+  color: var(--on-cream-muted);
+  font-family: var(--font-mono);
+  font-size: 9px;
+}
+
+.tax-resource-bottom button {
+  border: 0;
+  background: transparent;
+  color: var(--midnight-navy);
+  font-family: var(--font-mono);
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.tax-resource-bottom button span {
+  color: #9b8050;
+  margin-left: 8px;
+}
+
+.tax-faq-section {
+  padding: 110px 7%;
+  background: var(--deep-blue);
+  color: var(--warm-cream);
+}
+
+.tax-faq-layout {
+  display: grid;
+  grid-template-columns: 0.8fr 1.2fr;
+  gap: 9%;
+}
+
+.tax-faq-heading {
+  align-self: start;
+  position: sticky;
+  top: 120px;
+}
+
+.tax-faq-heading h2 span {
+  color: var(--gold-highlight);
+}
+
+.tax-faq-heading > p {
+  color: var(--on-navy-muted);
+}
+
+.tax-faq-list {
+  border-top: 1px solid var(--navy-border);
+}
+
+.tax-faq-item {
+  border-bottom: 1px solid var(--navy-border);
+}
+
+.tax-faq-question {
+  display: grid;
+  grid-template-columns: 38px 1fr 25px;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  padding: 23px 0;
+  border: 0;
+  background: transparent;
+  color: var(--warm-cream);
+  text-align: left;
+  font-family: var(--font-sans);
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.tax-faq-number {
+  color: var(--muted-teal);
+  font-family: var(--font-mono);
+  font-size: 11px;
+}
+
+.tax-faq-icon {
+  color: var(--gold-highlight);
+  font-size: 23px;
+  text-align: right;
+}
+
+.tax-faq-answer {
+  padding: 0 35px 22px 52px;
+}
+
+.tax-faq-answer p {
+  max-width: 560px;
+  color: var(--on-navy-muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.tax-faq-item.active .tax-faq-question {
+  color: var(--gold-highlight);
+}
+
+.final-cta-section {
+  position: relative;
+  overflow: hidden;
+  padding: 75px 7% 30px;
+  background:
+    radial-gradient(ellipse at 50% 50%, rgba(37, 48, 75, 0.85), transparent 65%),
+    var(--midnight-navy);
+  color: var(--warm-cream);
+}
+
+.final-cta-decoration,
+.final-cta-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  color: var(--on-navy-muted);
+  font-family: var(--font-mono);
+  font-size: 9px;
+  letter-spacing: 1px;
+}
+
+.final-cta-content {
+  max-width: 850px;
+  margin: 100px auto 110px;
+  text-align: center;
+}
+
+.final-cta-content .tax-section-label {
+  color: var(--gold-highlight);
+}
+
+.final-cta-content h2 {
+  margin: 0;
+  font-size: clamp(40px, 6vw, 76px);
+  line-height: 1.08;
+  letter-spacing: -3px;
+}
+
+.final-cta-content > p {
+  max-width: 600px;
+  margin: 25px auto 0;
+  color: var(--on-navy-muted);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.final-cta-actions {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 35px;
+}
+
+.final-cta-actions button {
+  min-height: 48px;
+  padding: 0 24px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.final-cta-primary {
+  border: 1px solid var(--metallic-gold);
+  background: var(--metallic-gold);
+  color: var(--deep-blue);
+}
+
+.final-cta-primary:hover {
+  background: var(--gold-highlight);
+  transform: translateY(-3px);
+}
+
+.final-cta-primary span {
+  margin-left: 14px;
+}
+
+.final-cta-secondary {
+  border: 1px solid var(--navy-border);
+  background: transparent;
+  color: var(--warm-cream);
+}
+
+.final-cta-secondary:hover {
+  border-color: var(--metallic-gold);
+  color: var(--gold-highlight);
+}
+
+.final-cta-bottom {
+  padding-top: 22px;
+  border-top: 1px solid var(--navy-border);
+}
+
+@media (max-width: 850px) {
+  .tax-resource-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .tax-faq-layout {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .tax-faq-heading {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .tax-resource-section,
+  .tax-faq-section {
+    padding: 75px 6%;
+  }
+
+  .tax-resource-grid {
+    grid-template-columns: 1fr;
+    margin-top: 40px;
+  }
+
+  .tax-resource-card {
+    min-height: 290px;
+  }
+
+  .tax-faq-question {
+    grid-template-columns: 28px 1fr 20px;
+    gap: 9px;
+    font-size: 14px;
+  }
+
+  .tax-faq-answer {
+    padding-left: 37px;
+  }
+
+  .final-cta-section {
+    padding: 55px 6% 25px;
+  }
+
+  .final-cta-content {
+    margin: 75px auto;
+  }
+
+  .final-cta-content h2 {
+    letter-spacing: -1.5px;
+  }
+
+  .final-cta-decoration,
+  .final-cta-bottom {
+    font-size: 8px;
+  }
+}
